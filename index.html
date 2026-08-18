@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robux Demo — Fan Mockup</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050505;color:#f5f5f5;font-family:Arial,Helvetica,sans-serif}
+.header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid #222;position:sticky;top:0;background:#070707;z-index:5}
+.logo{font-weight:800;font-size:23px;letter-spacing:-1px}.balance{border:1px solid #164a78;background:#071625;border-radius:30px;padding:13px 20px;color:#21a8ff;font-weight:700}
+.demo{background:#201500;border-bottom:1px solid #684800;text-align:center;padding:18px 22px;color:#e9c25b}
+.badge{display:inline-block;background:#8a6200;color:#ffe58c;border-radius:18px;padding:7px 18px;font-weight:800;margin-bottom:10px}
+.demo p{margin:0;line-height:1.5;font-size:14px}.wrap{max-width:760px;margin:auto;padding:28px 18px 100px}
+.send{display:block;margin:0 0 54px auto;border:1px solid #075aa1;background:#071c2e;color:#29aaff;border-radius:32px;padding:16px 26px;font-size:17px;font-weight:700}
+.hero{text-align:center;font-size:42px;font-weight:800;line-height:1.12;margin:0 auto 58px}.blue{color:#08a8ff}
+.cards{display:grid;gap:14px}.card{background:#101216;border:1px solid #252a33;border-radius:16px;padding:18px;display:flex;align-items:center;justify-content:space-between}
+.robux{font-size:22px;font-weight:800}.bonus{color:#999;font-size:14px;margin-top:5px}.price{background:#191d24;border-radius:12px;padding:12px 15px;color:#ddd;font-weight:700}
+.chat{position:fixed;left:14px;right:14px;bottom:18px;background:#11151c;border:1px solid #2a3039;border-radius:22px;padding:13px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 8px 30px #000;z-index:8}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#6b25d9,#111);display:grid;place-items:center;font-weight:800}.chat span{color:#aaa}.heart{margin-left:auto;font-size:22px}
+button{cursor:pointer}button:active{transform:scale(.98)}
+.toast{position:fixed;top:84px;left:50%;transform:translateX(-50%);background:#171b20;border:1px solid #333;border-radius:12px;padding:12px 18px;display:none;z-index:20}
+@media(max-width:520px){.hero{font-size:38px}.header{height:64px}.balance{font-size:14px;padding:11px 15px}.send{margin-bottom:48px}.wrap{padding-top:24px}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="logo">ROBLOX</div>
+  <div class="balance">◈ 11,106,611</div>
+</header>
+
+<section class="demo">
+  <div class="badge">DEMO</div>
+  <p>Simulation only — this is a fan-made mockup. No real Robux are purchased,<br>sent, or received, and no real account is affected.</p>
+</section>
+
+<main class="wrap">
+  <button class="send" onclick="showToast('Demo only — no Robux were sent.')">◈ &nbsp; Send Robux</button>
+  <h1 class="hero">Enjoy up to <span class="blue">25%</span><br>more Robux</h1>
+
+  <section class="cards">
+    <div class="card"><div><div class="robux">24,000</div><div class="bonus">+1,500 bonus</div></div><div class="price">€239.99</div></div>
+    <div class="card"><div><div class="robux">5,250</div><div class="bonus">+750 bonus</div></div><div class="price">€59.99</div></div>
+    <div class="card"><div><div class="robux">2,000</div><div class="bonus">+250 bonus</div></div><div class="price">€24.99</div></div>
+  </section>
+</main>
+
+<div class="chat">
+  <div class="avatar">M</div>
+  <div><b>@META_BLOX_YT</b><br><span>LIKE AND SUBSCRIBE</span></div>
+  <div class="heart">♥</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(msg){
+ const t=document.getElementById('toast'); t.textContent=msg; t.style.display='block';
+ setTimeout(()=>t.style.display='none',1800);
+}
+</script>
+</body>
+</html>
